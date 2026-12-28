@@ -1,0 +1,32 @@
+name: aplikasi_akademik
+description: "Aplikasi Akademik Mahasiswa - proyek semester Pemrograman Mobile (SIF65005)."
+publish_to: 'none'
+
+version: 0.8.0+1
+
+environment:
+  # Dart 3. Sesuaikan batas bawah dengan versi Dart di lab (flutter --version).
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  # Database SQLite untuk Android/iOS.
+  sqflite: ^2.3.0
+  # Menyusun lokasi file database.
+  path: ^1.8.3
+  # SQLite untuk Windows/Linux dan untuk pengujian di laptop.
+  sqflite_common_ffi: ^2.3.0
+  # Pengayaan: penyimpanan kunci-nilai sederhana.
+  shared_preferences: ^2.2.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  # Bila `flutter pub get` gagal karena versi, samakan dengan hasil
+  # `flutter create` di lab.
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
